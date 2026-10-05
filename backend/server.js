@@ -6,6 +6,7 @@ const Quiz = require("./models/Quiz");
 const { createClient } = require("redis");
 
 const app = express();
+const cors = require("cors");
 
 const server = http.createServer(app);
 
@@ -18,6 +19,7 @@ const io = new Server(server, {
 const redisClient = createClient({
   url: "redis://localhost:6379"
 });
+app.use(cors());
 app.use(express.json());
 
 mongoose

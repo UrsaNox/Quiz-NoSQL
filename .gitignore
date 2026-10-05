@@ -1,3 +1,6 @@
 node_modules/
 .env
+.env.*
 frontend/test.html
+dist/
+*.log
